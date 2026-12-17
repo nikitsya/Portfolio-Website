@@ -1,4 +1,6 @@
 {
+  "brands/android.svg": "https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg",
+  "brands/androidstudio.svg": "https://raw.githubusercontent.com/devicons/devicon/master/icons/androidstudio/androidstudio-original.svg",
   "brands/aws.svg": "https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg",
   "brands/bootstrap.svg": "https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg",
   "brands/cplusplus.svg": "https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg",
@@ -13,6 +15,7 @@
   "brands/intellij.svg": "https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg",
   "brands/java.svg": "https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg",
   "brands/javascript.svg": "https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg",
+  "brands/jetpackcompose.svg": "https://raw.githubusercontent.com/devicons/devicon/master/icons/jetpackcompose/jetpackcompose-original.svg",
   "brands/junit.svg": "https://raw.githubusercontent.com/devicons/devicon/master/icons/junit/junit-original.svg",
   "brands/kotlin.svg": "https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg",
   "brands/laravel.svg": "https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg",
@@ -51,6 +54,7 @@
   "ui/database.svg": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/database.svg",
   "ui/file-text.svg": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/file-text.svg",
   "ui/flask-conical.svg": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/flask-conical.svg",
+  "ui/hard-drive.svg": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/hard-drive.svg",
   "ui/key-round.svg": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/key-round.svg",
   "ui/mail.svg": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/mail.svg",
   "ui/map-pin.svg": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/map-pin.svg",
