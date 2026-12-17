@@ -5,11 +5,11 @@
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>Nikita Smiichyk - Projects</title>
     <meta
-        content="Backend, AI integration and IoT projects by Nikita Smiichyk, including Billing Platform with Ask AI, UniStow and TempSafe."
+        content="Web applications, databases and IoT projects by Nikita Smiichyk, including Billing Platform, UniStow, TempSafe and Pokémon Database System."
         name="description"/>
     <link href="../favicon.svg?v=20261107-split-n" rel="icon" type="image/svg+xml"/>
     <link href="../favicon.svg?v=20261107-split-n" rel="apple-touch-icon"/>
-    <link href="../assets/css/site.css?v=20261124" rel="stylesheet"/>
+    <link href="../assets/css/site.css?v=20261217-tempsafe-mobile" rel="stylesheet"/>
 </head>
 <body class="minimal-home">
 <div data-navigation-src="../partials/site-navigation.html" data-site-navigation></div>
@@ -17,40 +17,26 @@
 <main class="minimal-layout">
     <section class="minimal-section">
         <h1>Projects</h1>
-        <p class="minimal-lead">Selected backend, API, AI integration and IoT projects.</p>
+        <p class="minimal-lead">Selected projects in web development, databases, AI integration and IoT.</p>
 
         <div class="projects-list">
-            <article class="project-entry">
-                <div class="project-heading">
-                    <span class="project-number">01</span>
-                    <h2>Billing Platform</h2>
-                </div>
-                <ul aria-label="Tech stack" class="project-stack" role="list">
-                    <li><img alt="Java" height="22" src="../assets/icons/brands/java.svg" title="Java" width="22"/></li>
-                    <li><img alt="Spring Boot" height="22" src="../assets/icons/brands/spring.svg" title="Spring Boot"
-                             width="22"/></li>
-                    <li><img alt="Spring Data JPA" height="22" src="../assets/icons/brands/spring.svg"
-                             title="Spring Data JPA"
-                             width="22"/></li>
-                    <li><img alt="PostgreSQL" height="22" src="../assets/icons/brands/postgresql.svg" title="PostgreSQL"
-                             width="22"/></li>
-                    <li><img alt="Flyway" height="22" src="../assets/icons/brands/flyway.svg" title="Flyway"
-                             width="22"/>
-                    </li>
-                    <li><img alt="REST API" height="22" src="../assets/icons/ui/network.svg" title="REST API"
-                             width="22"/></li>
-                    <li><img alt="Docker" height="22" src="../assets/icons/brands/docker.svg" title="Docker"
-                             width="22"/>
-                    </li>
-                    <li><img alt="Render" height="22" src="../assets/icons/brands/render.svg" title="Render"
-                             width="22"/>
-                    </li>
-                    <li><img alt="Neon" height="22" src="../assets/icons/brands/neon.svg" title="Neon" width="22"/></li>
-                    <li><img alt="JavaScript" height="22" src="../assets/icons/brands/javascript.svg" title="JavaScript"
-                             width="22"/></li>
-                    <li><img alt="OpenAI Responses API" height="22" src="../assets/icons/ui/braces.svg"
-                             title="OpenAI Responses API" width="22"/></li>
-                </ul>
+            <details class="project-entry">
+                <summary aria-describedby="billing-stack" aria-labelledby="billing-title" class="project-heading">
+                    <h2>
+                        <span class="project-number">01</span>
+                        <span class="project-title" id="billing-title">Billing Platform</span>
+                        <span class="project-stack" id="billing-stack">
+                            <img alt="Java 21" height="22" src="../assets/icons/brands/java.svg"
+                                 title="Java 21" width="22"/>
+                            <img alt="Spring Boot" height="22" src="../assets/icons/brands/springboot.svg"
+                                 title="Spring Boot" width="22"/>
+                            <img alt="PostgreSQL" height="22" src="../assets/icons/brands/postgresql.svg"
+                                 title="PostgreSQL" width="22"/>
+                            <img alt="OpenAI Responses API" height="22" src="../assets/icons/brands/openai.svg"
+                                 title="OpenAI Responses API" width="22"/>
+                        </span>
+                    </h2>
+                </summary>
                 <p class="project-summary">A billing prototype for customers, subscriptions and payment intents, with an
                     AI
                     assistant that explains the project.</p>
@@ -158,44 +144,34 @@
                         repositories, and answers include links pinned to the source commits. The integration supports
                         follow-up questions, keeps the API key on the server and enforces persistent usage limits in
                         PostgreSQL.</p>
-                    <p class="project-tech"><strong>Tech:</strong> Java, Spring Boot, Spring Data JPA, PostgreSQL,
-                        Flyway,
-                        REST API, Docker, Render, Neon, JavaScript, OpenAI Responses API, function calling</p>
+                    <p class="project-tech"><strong>Tech:</strong> Java 21, Spring Boot, Spring Data JPA,
+                        PostgreSQL, Flyway, REST API, OpenAI Responses API, GitHub API, JavaScript, HTML5, CSS3,
+                        Maven, JUnit 5, Docker, Render, Neon, GitHub Actions, Spring Web MVC, Spring Boot Actuator,
+                        Spring JDBC, Jakarta Bean Validation, SQL, JSON, Jackson, ES Modules, Fetch API,
+                        Function calling, Mockito, MockMvc, H2 test database, Node.js test runner, npm</p>
                 </details>
-            </article>
+            </details>
 
-            <article class="project-entry">
-                <div class="project-heading">
-                    <span class="project-number">02</span>
-                    <h2>UniStow</h2>
-                </div>
-                <ul aria-label="Tech stack" class="project-stack" role="list">
-                    <li><img alt="Python" height="22" src="../assets/icons/brands/python.svg" title="Python"
-                             width="22"/>
-                    </li>
-                    <li><img alt="FastAPI" height="22" src="../assets/icons/brands/fastapi.svg" title="FastAPI"
-                             width="22"/></li>
-                    <li><img alt="PostgreSQL" height="22" src="../assets/icons/brands/postgresql.svg" title="PostgreSQL"
-                             width="22"/></li>
-                    <li><img alt="Stripe Checkout" height="22"
-                             src="../assets/icons/brands/stripe.svg?v=20261107-brand-colour"
-                             title="Stripe Checkout" width="22"/></li>
-                    <li><img alt="MQTT over TLS with Eclipse Mosquitto" height="22"
-                             src="../assets/icons/brands/mqtt.svg" title="MQTT over TLS with Eclipse Mosquitto"
-                             width="22"/></li>
-                    <li><img alt="Raspberry Pi" height="22" src="../assets/icons/brands/raspberrypi.svg"
-                             title="Raspberry Pi"
-                             width="22"/></li>
-                    <li><img alt="unittest" height="22" src="../assets/icons/ui/flask-conical.svg" title="unittest"
-                             width="22"/></li>
-                    <li><img alt="Docker" height="22" src="../assets/icons/brands/docker.svg" title="Docker"
-                             width="22"/>
-                    </li>
-                    <li><img alt="AWS EC2" height="22" src="../assets/icons/brands/aws.svg" title="AWS EC2" width="22"/>
-                    </li>
-                    <li><img alt="Nginx" height="22" src="../assets/icons/brands/nginx.svg" title="Nginx" width="22"/>
-                    </li>
-                </ul>
+            <details class="project-entry">
+                <summary aria-describedby="unistow-stack" aria-labelledby="unistow-title" class="project-heading">
+                    <h2>
+                        <span class="project-number">02</span>
+                        <span class="project-title" id="unistow-title">UniStow</span>
+                        <span class="project-stack" id="unistow-stack">
+                            <img alt="Python" height="22" src="../assets/icons/brands/python.svg"
+                                 title="Python" width="22"/>
+                            <img alt="FastAPI" height="22" src="../assets/icons/brands/fastapi.svg"
+                                 title="FastAPI" width="22"/>
+                            <img alt="PostgreSQL" height="22" src="../assets/icons/brands/postgresql.svg"
+                                 title="PostgreSQL" width="22"/>
+                            <img alt="Stripe Checkout" height="22"
+                                 src="../assets/icons/brands/stripe.svg?v=20261107-brand-colour"
+                                 title="Stripe Checkout" width="22"/>
+                            <img alt="Raspberry Pi 400" height="22" src="../assets/icons/brands/raspberrypi.svg"
+                                 title="Raspberry Pi 400" width="22"/>
+                        </span>
+                    </h2>
+                </summary>
                 <p class="project-summary">A campus locker prototype with reservations, Stripe test payments and
                     Raspberry Pi access control.</p>
                 <p class="project-contribution"><strong>What I built:</strong> Built the FastAPI rental backend,
@@ -361,44 +337,44 @@
                         commands, lost acknowledgements and the collection cycle.</p>
                     <p>The application and MQTT broker run on AWS EC2, with Nginx serving HTTPS and PostgreSQL running
                         in Docker.</p>
-                    <p class="project-tech"><strong>Tech:</strong> Python, FastAPI, Jinja2, async SQLAlchemy,
-                        PostgreSQL, Stripe Checkout, MQTT over TLS, Eclipse Mosquitto, Raspberry Pi, unittest,
-                        Docker, AWS EC2, Nginx</p>
+                    <p class="project-tech"><strong>Tech:</strong> Python, FastAPI, PostgreSQL, Async SQLAlchemy,
+                        Stripe Checkout, MQTT over TLS, Raspberry Pi 400, Eclipse Mosquitto, Jinja2, JavaScript,
+                        HTML5, CSS3, Docker, AWS EC2, Nginx, Ubuntu, Pydantic, uv, Starlette, Uvicorn, REST API,
+                        JSON, SQL, Psycopg, Stripe webhooks, HTTPX, Argon2, python-dotenv, Eclipse Paho MQTT,
+                        GPIO Zero, pigpio, SG92R servo, Magnetic door sensor, unittest, Docker Compose, HTTPS,
+                        Let's Encrypt, Certbot, systemd</p>
                 </details>
-            </article>
+            </details>
 
-            <article class="project-entry">
-                <div class="project-heading">
-                    <span class="project-number">03</span>
-                    <h2>TempSafe</h2>
-                    <span class="project-label">Group project</span>
-                </div>
-                <ul aria-label="Tech stack" class="project-stack" role="list">
-                    <li><img alt="Python" height="22" src="../assets/icons/brands/python.svg" title="Python"
-                             width="22"/>
-                    </li>
-                    <li><img alt="FastAPI" height="22" src="../assets/icons/brands/fastapi.svg" title="FastAPI"
-                             width="22"/></li>
-                    <li><img alt="MQTT over TLS with Eclipse Mosquitto" height="22"
-                             src="../assets/icons/brands/mqtt.svg" title="MQTT over TLS with Eclipse Mosquitto"
-                             width="22"/></li>
-                    <li><img alt="SQLAlchemy" height="22" src="../assets/icons/brands/sqlalchemy.svg" title="SQLAlchemy"
-                             width="22"/></li>
-                    <li><img alt="MySQL" height="22" src="../assets/icons/brands/mysql.svg" title="MySQL" width="22"/>
-                    </li>
-                    <li><img alt="pytest" height="22" src="../assets/icons/brands/pytest.svg" title="pytest"
-                             width="22"/>
-                    </li>
-                    <li><img alt="Docker" height="22" src="../assets/icons/brands/docker.svg" title="Docker"
-                             width="22"/>
-                    </li>
-                    <li><img alt="AWS EC2" height="22" src="../assets/icons/brands/aws.svg" title="AWS EC2" width="22"/>
-                    </li>
-                    <li><img alt="Nginx" height="22" src="../assets/icons/brands/nginx.svg" title="Nginx" width="22"/>
-                    </li>
-                </ul>
-                <p class="project-summary">Monitors a prototype medication box through a signed-in dashboard,
-                    temperature history and adjustable device thresholds.</p>
+            <details class="project-entry">
+                <summary aria-describedby="tempsafe-stack" aria-labelledby="tempsafe-title tempsafe-labels"
+                         class="project-heading">
+                    <h2>
+                        <span class="project-number">03</span>
+                        <span class="project-title" id="tempsafe-title">TempSafe</span>
+                        <span class="project-stack" id="tempsafe-stack">
+                            <img alt="Python" height="22" src="../assets/icons/brands/python.svg"
+                                 title="Python" width="22"/>
+                            <img alt="Kotlin" height="22" src="../assets/icons/brands/kotlin.svg"
+                                 title="Kotlin" width="22"/>
+                            <img alt="MySQL" height="22" src="../assets/icons/brands/mysql.svg"
+                                 title="MySQL" width="22"/>
+                            <img alt="MQTT over TLS" height="22" src="../assets/icons/brands/mqtt.svg"
+                                 title="MQTT over TLS" width="22"/>
+                            <img alt="Raspberry Pi 5" height="22" src="../assets/icons/brands/raspberrypi.svg"
+                                 title="Raspberry Pi 5" width="22"/>
+                            <img alt="SCD41 temperature sensor" height="22" src="../assets/icons/ui/thermometer.svg"
+                                 title="SCD41 temperature sensor" width="22"/>
+                        </span>
+                        <span class="project-labels" id="tempsafe-labels">
+                            <span class="project-label project-label-sign-in">Sign-in required</span>
+                            <span class="project-label">Group project</span>
+                        </span>
+                    </h2>
+                </summary>
+                <p class="project-summary">TempSafe monitors the temperature inside a prototype medication box.
+                    The web dashboard shows past readings and lets users adjust temperature limits. TempSafe Mobile,
+                    a companion Android app built with Kotlin, uses the same API.</p>
                 <p class="project-contribution"><strong>My contribution:</strong> Developed the backend, database and
                     tests in a team of three, including authentication, access control, reading history and
                     temperature configuration.</p>
@@ -420,11 +396,13 @@
                 <div class="project-links">
                     <a href="https://tempsafe.app" rel="noreferrer" target="_blank">tempsafe.app</a>
                     <a href="https://github.com/nikitsya/TempSafe" rel="noreferrer"
-                       target="_blank">View on GitHub</a>
+                       target="_blank">TempSafe repository</a>
+                    <a href="https://github.com/nikitsya/TempSafe-Mobile" rel="noreferrer"
+                       target="_blank">TempSafe Mobile repository</a>
                 </div>
                 <details class="project-details project-screenshots">
                     <summary>Screenshots</summary>
-                    <p>Mobile interface examples from the 22 November usability review.</p>
+                    <p>The web dashboard on a phone during the 22 November usability review.</p>
                     <div class="project-screenshot-gallery">
                         <figure class="project-screenshot project-screenshot-mobile">
                             <a aria-label="Open TempSafe mobile dashboard screenshot at full size"
@@ -490,37 +468,90 @@
                         sensor faults and gaps in the data. My pytest coverage includes session and box access,
                         configuration changes, conflicting readings and failed writes. The dashboard and API run on
                         AWS EC2 behind Nginx.</p>
-                    <p class="project-tech"><strong>Tech:</strong> Python, FastAPI, MQTT over TLS, Eclipse Mosquitto,
-                        async SQLAlchemy, MySQL, pytest, Docker, AWS EC2, Nginx</p>
+                    <p class="project-tech"><strong>Tech:</strong> Python, Kotlin, FastAPI, MySQL, Async SQLAlchemy,
+                        MQTT over TLS, Raspberry Pi 5, SQLite, Eclipse Mosquitto, Jinja2, JavaScript, HTML5, CSS3,
+                        pytest, Docker, AWS EC2, Nginx, Ubuntu, Figma, Uvicorn, Fetch API, REST API, JSON, SQL,
+                        aiomysql, aiosqlite, Argon2, python-dotenv, FastMQTT, Eclipse Paho MQTT, GPIO Zero,
+                        Adafruit CircuitPython, SCD41 sensor, AM2302 sensor, LED, Passive buzzer,
+                        Web Push (pywebpush), Service worker, CSV export, HTTPX, Docker Compose, HTTPS,
+                        Let's Encrypt, Certbot, systemd</p>
                 </details>
-            </article>
+            </details>
 
-            <article class="project-entry">
-                <div class="project-heading">
-                    <span class="project-number">04</span>
-                    <h2>Supermarket Store System</h2>
-                    <span class="project-label">Group project</span>
-                </div>
-                <ul aria-label="Tech stack" class="project-stack" role="list">
-                    <li><img alt="Java 17" height="22" src="../assets/icons/brands/java.svg" title="Java 17"
-                             width="22"/>
+            <details class="project-entry">
+                <summary aria-describedby="pokemon-stack" aria-labelledby="pokemon-title pokemon-labels"
+                         class="project-heading">
+                    <h2>
+                        <span class="project-number">04</span>
+                        <span class="project-title" id="pokemon-title">Pokémon Database System</span>
+                        <span class="project-stack" id="pokemon-stack">
+                            <img alt="Java" height="22" src="../assets/icons/brands/java.svg" title="Java" width="22"/>
+                            <img alt="MySQL" height="22" src="../assets/icons/brands/mysql.svg"
+                                 title="MySQL" width="22"/>
+                            <img alt="JDBC" height="22" src="../assets/icons/ui/database-zap.svg"
+                                 title="JDBC" width="22"/>
+                        </span>
+                        <span class="project-labels" id="pokemon-labels">
+                            <span class="project-label">Group project</span>
+                        </span>
+                    </h2>
+                </summary>
+                <p class="project-summary">A Java console application for exploring Pokémon by type, finding wild
+                    encounters by region and viewing each trainer's team.</p>
+                <p class="project-contribution"><strong>My contribution:</strong> Built the Java menu, JDBC query
+                    methods and table formatter. Wrote MySQL procedures to register trainers with a starter
+                    Pokémon and transfer wild Pokémon into a trainer's team.</p>
+                <h3 class="project-decisions-heading">Key technical decisions</h3>
+                <ul class="project-decisions">
+                    <li><strong>Ownership transfers:</strong> A transaction adds the Pokémon to a trainer's team
+                        and removes the wild encounter, rolling back both changes on an SQL error.
                     </li>
-                    <li><img alt="Maven" height="22" src="../assets/icons/brands/maven.svg" title="Maven" width="22"/>
+                    <li><strong>Type lookups:</strong> Indexes support joins on the species and type IDs. A view
+                        displays all the types for each species in a single row.
                     </li>
-                    <li><img alt="MySQL" height="22" src="../assets/icons/brands/mysql.svg" title="MySQL" width="22"/>
+                    <li><strong>Level limits:</strong> A trigger adjusts levels outside the range of 1 to 100
+                        before MySQL inserts the record.
                     </li>
-                    <li><img alt="JDBC" height="22" src="../assets/icons/ui/database-zap.svg" title="JDBC"
-                             width="22"/></li>
-                    <li><img alt="Jackson" height="22" src="../assets/icons/ui/braces.svg" title="Jackson"
-                             width="22"/></li>
-                    <li><img alt="TCP sockets" height="22" src="../assets/icons/ui/network.svg" title="TCP sockets"
-                             width="22"/></li>
-                    <li><img alt="ExecutorService" height="22" src="../assets/icons/ui/workflow.svg"
-                             title="ExecutorService"
-                             width="22"/></li>
-                    <li><img alt="JUnit 5" height="22" src="../assets/icons/brands/junit.svg" title="JUnit 5"
-                             width="22"/></li>
                 </ul>
+                <div class="project-links">
+                    <a href="https://github.com/nikitsya/Pokemon-Database" rel="noreferrer" target="_blank">Portfolio
+                        version</a>
+                    <a href="https://github.com/Bernie-Joyce/Database_systems_2" rel="noreferrer" target="_blank">Original
+                        team repository</a>
+                </div>
+                <details class="project-details">
+                    <summary>Implementation details</summary>
+                    <p>I used JDBC prepared statements for queries filtered by type or region. The console menu
+                        also lists trainers, gym leaders and calculated Pokémon stats. My result formatter reads
+                        column names from the query results so the same code can display different reports.</p>
+                    <p>In MySQL, my registration procedure uses the newly created trainer's ID to assign a starter
+                        Pokémon. I also wrote the ownership transfer transaction, the level trigger and the view
+                        that combines multiple types into one field.</p>
+                    <p class="project-tech"><strong>Tech:</strong> Java, MySQL, SQL, JDBC, MySQL Connector/J</p>
+                </details>
+            </details>
+
+            <details class="project-entry">
+                <summary aria-describedby="supermarket-stack" aria-labelledby="supermarket-title supermarket-labels"
+                         class="project-heading">
+                    <h2>
+                        <span class="project-number">05</span>
+                        <span class="project-title" id="supermarket-title">Supermarket Store System</span>
+                        <span class="project-stack" id="supermarket-stack">
+                            <img alt="Java 17" height="22" src="../assets/icons/brands/java.svg"
+                                 title="Java 17" width="22"/>
+                            <img alt="MySQL" height="22" src="../assets/icons/brands/mysql.svg"
+                                 title="MySQL" width="22"/>
+                            <img alt="TCP sockets" height="22" src="../assets/icons/ui/network.svg"
+                                 title="TCP sockets" width="22"/>
+                            <img alt="JUnit 5" height="22" src="../assets/icons/brands/junit.svg"
+                                 title="JUnit 5" width="22"/>
+                        </span>
+                        <span class="project-labels" id="supermarket-labels">
+                            <span class="project-label">Group project</span>
+                        </span>
+                    </h2>
+                </summary>
                 <p class="project-summary">Manages supermarket departments, products, stock, prices and images.</p>
                 <p class="project-contribution"><strong>My contribution:</strong> Built the product module
                     (validation, JDBC CRUD and image upload/retrieval), and added multithreading and routing to
@@ -546,42 +577,31 @@
                         and added server-side error logging. My tests cover product validation, persistence and
                         image retrieval, plus client/server behaviour for invalid JSON, valid requests and
                         disconnects.</p>
-                    <p class="project-tech"><strong>Tech:</strong> Java 17, Maven, MySQL, JDBC, Jackson, TCP sockets,
-                        ExecutorService, JUnit 5</p>
+                    <p class="project-tech"><strong>Tech:</strong> Java 17, Maven, MySQL, SQL, JDBC,
+                        MySQL Connector/J, JSON, Jackson Databind, TCP sockets, ExecutorService, JUnit 5,
+                        Maven Surefire, Javadoc</p>
                 </details>
-            </article>
+            </details>
 
-            <article class="project-entry">
-                <div class="project-heading">
-                    <span class="project-number">05</span>
-                    <h2>World Cup 2026 Mexico Guide</h2>
-                </div>
-                <ul aria-label="Tech stack" class="project-stack" role="list">
-                    <li><img alt="Vanilla JavaScript" height="22" src="../assets/icons/brands/javascript.svg"
-                             title="Vanilla JavaScript"
-                             width="22"/></li>
-                    <li><img alt="ES Modules" height="22" src="../assets/icons/ui/boxes.svg" title="ES Modules"
-                             width="22"/></li>
-                    <li><img alt="HTML" height="22" src="../assets/icons/brands/html5.svg" title="HTML" width="22"/>
-                    </li>
-                    <li><img alt="CSS" height="22" src="../assets/icons/brands/css3.svg" title="CSS" width="22"/></li>
-                    <li><img alt="Google Maps API" height="22" src="../assets/icons/brands/googlemaps.svg"
-                             title="Google Maps API"
-                             width="22"/></li>
-                    <li><img alt="Google Places API" height="22" src="../assets/icons/ui/map-pin.svg"
-                             title="Google Places API"
-                             width="22"/></li>
-                    <li><img alt="Google Directions API" height="22" src="../assets/icons/ui/route.svg"
-                             title="Google Directions API"
-                             width="22"/></li>
-                    <li><img alt="Open-Meteo API" height="22" src="../assets/icons/ui/cloud-sun.svg"
-                             title="Open-Meteo API"
-                             width="22"/></li>
-                    <li><img alt="Frankfurter API" height="22" src="../assets/icons/ui/coins.svg"
-                             title="Frankfurter API"
-                             width="22"/></li>
-                    <li><img alt="PWA" height="22" src="../assets/icons/brands/pwa.svg" title="PWA" width="22"/></li>
-                </ul>
+            <details class="project-entry">
+                <summary aria-describedby="mexico-guide-stack" aria-labelledby="mexico-guide-title"
+                         class="project-heading">
+                    <h2>
+                        <span class="project-number">06</span>
+                        <span class="project-title" id="mexico-guide-title">World Cup 2026 Mexico Guide</span>
+                        <span class="project-stack" id="mexico-guide-stack">
+                            <img alt="Vanilla JavaScript" height="22" src="../assets/icons/brands/javascript.svg"
+                                 title="Vanilla JavaScript" width="22"/>
+                            <img alt="Google Maps JavaScript API" height="22"
+                                 src="../assets/icons/brands/googlemaps.svg"
+                                 title="Google Maps JavaScript API" width="22"/>
+                            <img alt="Google Directions API" height="22" src="../assets/icons/ui/route.svg"
+                                 title="Google Directions API" width="22"/>
+                            <img alt="Progressive Web App" height="22" src="../assets/icons/brands/pwa.svg"
+                                 title="Progressive Web App" width="22"/>
+                        </span>
+                    </h2>
+                </summary>
                 <p class="project-summary">Helps World Cup visitors explore Mexican stadiums, find nearby places and
                     plan routes.</p>
                 <p class="project-contribution"><strong>What I built:</strong> Integrated mapping, weather and currency
@@ -620,11 +640,12 @@
                         day plan and choose walking or driving directions. Added live weather and currency
                         conversion, reusing fetched exchange rates for subsequent conversions. Responsive layouts
                         and a service worker provide PWA support with cached static assets.</p>
-                    <p class="project-tech"><strong>Tech:</strong> Vanilla JavaScript, ES Modules, HTML, CSS, Google
-                        Maps
-                        API, Google Places API, Google Directions API, Open-Meteo API, Frankfurter API, PWA</p>
+                    <p class="project-tech"><strong>Tech:</strong> Vanilla JavaScript, ES Modules, HTML5, CSS3,
+                        Google Maps JavaScript API, Google Places API, Google Directions API, Open-Meteo API,
+                        Frankfurter API, JSON, Fetch API, Progressive Web App, Web App Manifest, Service worker,
+                        Cache API</p>
                 </details>
-            </article>
+            </details>
         </div>
     </section>
 </main>
